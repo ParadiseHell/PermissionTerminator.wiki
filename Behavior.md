@@ -18,7 +18,7 @@ There are 3 kinds of behavior in **ParmissionTerminator**.
 
 ### PermissionRationalBehavior
 
-Add a custom `PermissionRationalBehavior` using [PermissionRationalBehavior.Factory], (https://github.com/ParadiseHell/PermissionTerminator/blob/ffa61546a348830ecdd104a5919660c732885c23/library/src/main/java/me/paradisehell/permission/terminator/behavior/PermissionRationalBehavior.kt#L46), of course we can more type of `PermissionRationalBehavior`.
+Add a custom `PermissionRationalBehavior` using [PermissionRationalBehavior.Factory](https://github.com/ParadiseHell/PermissionTerminator/blob/ffa61546a348830ecdd104a5919660c732885c23/library/src/main/java/me/paradisehell/permission/terminator/behavior/PermissionRationalBehavior.kt#L46), of course we can more type of `PermissionRationalBehavior`.
 ```kotlin
 PermissionTerminator.addRationalBehaviorFactory(rationalType, rationalFactory)
 ```
