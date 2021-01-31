@@ -20,12 +20,12 @@ There are 3 kinds of behavior in **ParmissionTerminator**.
 
 Add a custom `PermissionRationalBehavior` using [PermissionRationalBehavior.Factory](https://github.com/ParadiseHell/PermissionTerminator/blob/ffa61546a348830ecdd104a5919660c732885c23/library/src/main/java/me/paradisehell/permission/terminator/behavior/PermissionRationalBehavior.kt#L46), of course we can more type of `PermissionRationalBehavior`.
 ```kotlin
-PermissionTerminator.addRationalBehaviorFactory(rationalType, rationalFactory)
+PermissionTerminator.addRationalBehaviorFactory(factoryType, factory)
 ```
 
 Set a default `PermissionRationalBehavior` to handle a common situation.
 ```kotlin
-PermissionTerminator.setDefaultRationalBehaviorFactoryType(rationType)
+PermissionTerminator.setDefaultRationalBehaviorFactoryType(factoryType)
 ```
 
 Use a different `PermissionRationalBehavior` not just default.
@@ -40,4 +40,56 @@ Disable to use `PermissionRationalBehavior`.
 PermissionTerminator
 	.with(this)
     .disableRationalBehavior()
+```
+
+### PermissionDenialBehavior
+
+Add a custom `PermissionDenialBehavior` using [PermissionDenialBehavior.Factory](https://github.com/ParadiseHell/PermissionTerminator/blob/ffa61546a348830ecdd104a5919660c732885c23/library/src/main/java/me/paradisehell/permission/terminator/behavior/PermissionDenialBehavior.kt#L47), of course we can more type of `PermissionDenialBehavior`.
+```kotlin
+PermissionTerminator.addDenialBehavior(type, factory)
+```
+
+Set a default `PermissionDenialBehavior` to handle a common situation.
+```kotlin
+PermissionTerminator.setDefaultDenialBehaviorFactoryType(factoryType)
+```
+
+Use a different `PermissionDenialBehavior` not just default.
+```koltin
+PermissionTerminator
+	.with(this)
+    .withDenialBehavior(denialType)
+```
+
+Disable to use `PermissionDenialBehavior`.
+```kotlin
+PermissionTerminator
+	.with(this)
+    .disableDenialBehavior()
+```
+
+### PermissionNeverAskBehavior
+
+Add a custom `PermissionNeverAskBehavior` using [PermissionNeverAskBehavior.Factory](https://github.com/ParadiseHell/PermissionTerminator/blob/ffa61546a348830ecdd104a5919660c732885c23/library/src/main/java/me/paradisehell/permission/terminator/behavior/PermissionNeverAskBehavior.kt#L44), of course we can more type of `PermissionNeverAskBehavior`.
+```kotlin
+PermissionTerminator.addNeverAskBehavior(factoryType, factory)
+```
+
+Set a default `PermissionNeverAskBehavior` to handle a common situation.
+```kotlin
+PermissionTerminator.setDefaultNeverAskBehaviorFactoryType(factoryType)
+```
+
+Use a different `PermissionNeverAskBehavior` not just default.
+```koltin
+PermissionTerminator
+	.with(this)
+    .withNeverAskBehavior(neverAskType)
+```
+
+Disable to use `PermissionNeverAskBehavior`.
+```kotlin
+PermissionTerminator
+	.with(this)
+    .disableNeverAskBehavior()
 ```
