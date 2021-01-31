@@ -1,1 +1,4 @@
-There are 3 kinds of behavior in **ParmissionTerminator** called **PermissionRationalBehavior**, **PermissionDenialBehavior** and **PermissionNeverAskBehavior**.
+There are 3 kinds of behavior in **ParmissionTerminator**.
+- **PermissionRationalBehavior**
+- **PermissionDenialBehavior**
+- **PermissionNeverAskBehavior**.
